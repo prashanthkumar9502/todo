@@ -10,5 +10,9 @@
     {
         "name": "spiderman",
          "password":1234
+    },
+    {
+       "name": "ironman",
+        "password":12345
     }
 ]
