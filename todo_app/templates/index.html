@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>To-Do App</title>
+</head>
+
+<body>
+
+    <h1>To-Do List</h1>
+    <div id="centre">
+        <form action="/submittodoitem" method="POST">
+
+            <label>Item Name:</label>
+            <input type="text" name="itemName" required>
+            <br><br>
+
+            <label>Item Description:</label>
+            <textarea name="itemDescription" required></textarea>
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100vh;
+        }
+
+        form {
+            margin-top: 50px;
+            text-align: center;
+        }
+    </style>
+
+</body>
+
+</html>
