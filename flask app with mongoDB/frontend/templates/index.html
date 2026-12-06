@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body>
+    <div id="centre">
+        <form action="/submit" method="post">
+            <h1>registration frorm</h1>
+            <p>today is {{ date }}</p>
+
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" required><br>
+
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password" required><br>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+    <style>
+    body  {
+        text-align: center;
+        background: #c0ffff;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 10px;
+    }
+</style>
+</body>
+</html>
